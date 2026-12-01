@@ -1,0 +1,187 @@
+{
+  "type": "FeatureCollection",
+  "name": "imagens_pontos",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "TimePhoto_20261130_085959.jpg",
+      "properties": {
+        "nome": "TimePhoto_20261130_085959",
+        "arquivo": "TimePhoto_20261130_085959.jpg",
+        "caminho": "IMGS/TimePhoto_20261130_085959.jpg",
+        "lat": -6.511091388888889,
+        "lon": -49.70330972222222,
+        "latlon": "-6.511091, -49.703310",
+        "utm": "22M 643377 9280114",
+        "utm_zone": 22,
+        "utm_band": "M",
+        "utm_easting": 643377,
+        "utm_northing": 9280114,
+        "utm_hemisphere": "S",
+        "data": "30/11/2026",
+        "horario": "08:59",
+        "legenda": "Revolvimento de solo",
+        "hash_md5": null,
+        "hash_sha256": "e6e44609253d48d6c7ffb88957ac412636b16c3c162c9c752277ec43ab11246f",
+        "origem_coordenadas": "ANDROID_EXIF_NATIVE",
+        "exif_js_status": "GPS_OK",
+        "exif_native_status": "GPS_OK",
+        "exif_native_modo_leitura": "SELECTED_URI_PFD",
+        "exif_native_seletor": null,
+        "exif_native_rotas_tentadas": null,
+        "duplicata_local_sha256": false,
+        "grupo_duplicata_sha256": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.70330972222222,
+          -6.511091388888889
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TimePhoto_20261130_083659.jpg",
+      "properties": {
+        "nome": "TimePhoto_20261130_083659",
+        "arquivo": "TimePhoto_20261130_083659.jpg",
+        "caminho": "IMGS/TimePhoto_20261130_083659.jpg",
+        "lat": -6.505441666666667,
+        "lon": -49.70238805555556,
+        "latlon": "-6.505442, -49.702388",
+        "utm": "22M 643480 9280738",
+        "utm_zone": 22,
+        "utm_band": "M",
+        "utm_easting": 643480,
+        "utm_northing": 9280738,
+        "utm_hemisphere": "S",
+        "data": "30/11/2026",
+        "horario": "08:36",
+        "legenda": "Acompanhamento de atividade",
+        "hash_md5": null,
+        "hash_sha256": "93c6f3035e3529486b2dd34d841cfcd43adfdab9c000318d61f513f538695fe0",
+        "origem_coordenadas": "ANDROID_EXIF_NATIVE",
+        "exif_js_status": "GPS_OK",
+        "exif_native_status": "GPS_OK",
+        "exif_native_modo_leitura": "SELECTED_URI_PFD",
+        "exif_native_seletor": null,
+        "exif_native_rotas_tentadas": null,
+        "duplicata_local_sha256": false,
+        "grupo_duplicata_sha256": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.70238805555556,
+          -6.505441666666667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TimePhoto_20261130_083647.jpg",
+      "properties": {
+        "nome": "TimePhoto_20261130_083647",
+        "arquivo": "TimePhoto_20261130_083647.jpg",
+        "caminho": "IMGS/TimePhoto_20261130_083647.jpg",
+        "lat": -6.505443055555555,
+        "lon": -49.70234833333333,
+        "latlon": "-6.505443, -49.702348",
+        "utm": "22M 643485 9280738",
+        "utm_zone": 22,
+        "utm_band": "M",
+        "utm_easting": 643485,
+        "utm_northing": 9280738,
+        "utm_hemisphere": "S",
+        "data": "30/11/2026",
+        "horario": "08:36",
+        "legenda": "Revolvimento de solo",
+        "hash_md5": null,
+        "hash_sha256": "db8a17f24b1866387c8f79a029f37f028da173dc722255f18e5d22dc820ef216",
+        "origem_coordenadas": "ANDROID_EXIF_NATIVE",
+        "exif_js_status": "GPS_OK",
+        "exif_native_status": "GPS_OK",
+        "exif_native_modo_leitura": "SELECTED_URI_PFD",
+        "exif_native_seletor": null,
+        "exif_native_rotas_tentadas": null,
+        "duplicata_local_sha256": false,
+        "grupo_duplicata_sha256": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.70234833333333,
+          -6.505443055555555
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TimePhoto_20261130_082855.jpg",
+      "properties": {
+        "nome": "TimePhoto_20261130_082855",
+        "arquivo": "TimePhoto_20261130_082855.jpg",
+        "caminho": "IMGS/TimePhoto_20261130_082855.jpg",
+        "lat": -6.505453055555556,
+        "lon": -49.70193805555556,
+        "latlon": "-6.505453, -49.701938",
+        "utm": "22M 643530 9280737",
+        "utm_zone": 22,
+        "utm_band": "M",
+        "utm_easting": 643530,
+        "utm_northing": 9280737,
+        "utm_hemisphere": "S",
+        "data": "30/11/2026",
+        "horario": "08:28",
+        "legenda": "Carregamento de solos",
+        "hash_md5": null,
+        "hash_sha256": "e6c54fe92ff83b22a4e838d9a8d3e9bedc737277ba0fb3643b718f308ecfecc9",
+        "origem_coordenadas": "ANDROID_EXIF_NATIVE",
+        "exif_js_status": "GPS_OK",
+        "exif_native_status": "GPS_OK",
+        "exif_native_modo_leitura": "SELECTED_URI_PFD",
+        "exif_native_seletor": null,
+        "exif_native_rotas_tentadas": null,
+        "duplicata_local_sha256": false,
+        "grupo_duplicata_sha256": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.70193805555556,
+          -6.505453055555556
+        ]
+      }
+    }
+  ],
+  "ficha": {
+    "id": "MX4Z8UVM",
+    "dataCampo": "2026-12-01",
+    "horaIni": "07:00",
+    "horaFim": "17:00",
+    "atividade": "Monitoramento",
+    "categoria": "ADA",
+    "projeto": "Santa Lúcia ",
+    "coordCampo": "Cícero Oliveira ",
+    "arqResp": "Cícero Oliveira ",
+    "tipoAcao": "Terraplanagem ",
+    "clima": "ensolarado",
+    "vegetacao": "Capim e gramíneas ",
+    "relevo": "Levemente acidentado ",
+    "solo": "Latossolo argiloso ",
+    "vestigios": "NAO",
+    "coleta": "NAO",
+    "desc": "Área antropisada com vegetação baixa onde predominam capim e gramíneas.",
+    "obs": "Durante acompanhamento das atividades, não evidênciamos materialidade aequeólogica.",
+    "modeloDocx": "MONITORAMENTO",
+    "status": "DRAFT",
+    "imagens_sem_gps": []
+  }
+}
